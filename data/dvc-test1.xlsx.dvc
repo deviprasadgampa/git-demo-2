@@ -1,0 +1,5 @@
+outs:
+- md5: f46cc414fb3cbc764e8ba17da63c9a90
+  size: 8369
+  hash: md5
+  path: dvc-test1.xlsx
